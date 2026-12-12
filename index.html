@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Raphael Thalles portfolio</title>
+<meta name="claude:search" content="A colourful portfolio home page for a UX and product designer. Eight case studies sit in a carousel, each with its own brand colour, a giant name in the background, the client logo floating in the centre and a side panel with the problem, the move and the result. Similar to a product configurator or a flavour picker on a drinks site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1E5BB0;--ink:#fff;--acc:#0b1f3a;--soft:rgba(255,255,255,.14)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "Inter Tight",system-ui,sans-serif;overflow-x:clip;transition:background .7s ease,color .5s ease}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:relative;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px clamp(16px,4vw,48px)}
+.brand{font-family:Anton,sans-serif;font-size:22px;letter-spacing:.5px;text-decoration:none}
+nav{display:flex;gap:clamp(12px,3vw,32px);font-weight:500;font-size:15px}
+nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
+.cta{background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:99px;font-weight:600;font-size:14px;text-decoration:none;transition:background .7s,color .7s}
+@media(max-width:640px){nav a:first-child{display:none}nav{gap:14px;font-size:14px}.cta{display:none}}
+</style>
+<header>
+  <a class="brand" href="#">RAPHAEL THALLES</a>
+  <nav><a href="index.html">Work</a><a href="about.html">About</a><a href="about.html#contact">Contact</a></nav>
+  <a class="cta" href="about.html#contact">Let's talk</a>
+</header>
+
+<style>
+main{position:relative;min-height:calc(100vh - 84px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(16px,3vw,40px);align-items:center;padding:0 clamp(16px,4vw,48px) 120px;max-width:1440px;margin:0 auto}
+.word{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:Anton,sans-serif;font-size:clamp(120px,24vw,380px);line-height:.85;color:var(--soft);white-space:nowrap;pointer-events:none;overflow:hidden;transition:opacity .4s}
+.info,.stage,.panel{position:relative;z-index:2}
+.tag{font-size:13px;font-weight:600;opacity:.8;margin:0 0 14px}
+h1{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(36px,4.4vw,60px);line-height:1.02;margin:0 0 16px}
+.lede{font-size:17px;opacity:.9;margin:0 0 22px;max-width:44ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.chips span{border:1px solid currentColor;border-radius:99px;padding:5px 12px;font-size:13px;opacity:.85}
+.open{display:inline-flex;align-items:center;gap:10px;background:var(--acc);color:var(--onacc,#fff);padding:14px 22px;border-radius:99px;font-weight:600;text-decoration:none;transition:background .7s,transform .2s}
+.open:hover{transform:translateX(4px)}
+.stage{aspect-ratio:1;display:grid;place-items:center}
+.disc{width:78%;aspect-ratio:1;border-radius:50%;background:var(--acc);display:grid;place-items:center;box-shadow:0 40px 80px rgba(0,0,0,.25);transition:background .7s,transform .6s cubic-bezier(.2,.8,.2,1)}
+.disc img{width:54%;max-height:54%;object-fit:contain}
+.disc .wm{font-family:Anton,sans-serif;font-size:clamp(48px,7vw,96px);color:var(--ink)}
+.blob{position:absolute;border-radius:50%;background:var(--ink);opacity:.18;animation:float 7s ease-in-out infinite}
+.blob:nth-child(2){width:14%;aspect-ratio:1;top:6%;right:10%}
+.blob:nth-child(3){width:8%;aspect-ratio:1;bottom:12%;left:6%;animation-delay:-2s}
+.blob:nth-child(4){width:5%;aspect-ratio:1;top:22%;left:14%;animation-delay:-4s;opacity:.3}
+@keyframes float{50%{transform:translateY(-18px)}}
+.swap .disc{transform:scale(.85) rotate(-8deg)}
+.swap .info,.swap .panel{opacity:0;transform:translateY(12px)}
+.info,.panel{transition:opacity .35s,transform .35s}
+.panel{background:var(--soft);backdrop-filter:blur(10px);border-radius:22px;padding:24px;transition:background .7s,opacity .35s,transform .35s}
+.panel h2{font-size:13px;font-weight:700;margin:0 0 6px;opacity:.75}
+.panel p{margin:0 0 18px;font-size:15px}
+.big{font-family:Anton,sans-serif;font-size:clamp(34px,3.6vw,52px);line-height:1;margin:6px 0 8px}
+.panel .note{font-size:14px;opacity:.85;margin:0}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr);padding-top:8px}.stage{width:min(56vw,260px);margin:0 auto;order:-1}.word{align-items:flex-start;padding-top:40px}}
+</style>
+<main id="m">
+  <div class="word" id="word"></div>
+  <section class="info">
+    <p class="tag" id="tag"></p>
+    <h1 id="title"></h1>
+    <p class="lede" id="lede"></p>
+    <div class="chips" id="chips"></div>
+    <a class="open" id="open" href="#">Read the case <span aria-hidden="true">→</span></a>
+  </section>
+  <div class="stage"><div class="disc" id="disc"></div><i class="blob"></i><i class="blob"></i><i class="blob"></i></div>
+  <aside class="panel">
+    <h2>The problem</h2><p id="prob"></p>
+    <h2>The move</h2><p id="move"></p>
+    <h2>The result</h2><div class="big" id="big"></div><p class="note" id="note"></p>
+  </aside>
+</main>
+
+<style>
+.picker{position:fixed;left:0;right:0;bottom:0;z-index:6;display:flex;align-items:center;justify-content:center;gap:12px;padding:12px 16px;background:var(--bg);box-shadow:0 -10px 30px rgba(0,0,0,.12);transition:background .7s}
+.dots{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px}
+.dots button{flex:none;scroll-snap-align:center;width:48px;height:48px;border-radius:50%;border:2px solid transparent;cursor:pointer;display:grid;place-items:center;transition:transform .2s,border-color .2s}
+.dots button img{width:58%;height:58%;object-fit:contain}
+.dots button b{font-family:Anton,sans-serif;font-weight:400;font-size:13px}
+.dots button[aria-current=true]{border-color:var(--ink);transform:scale(1.15)}
+.arrow{width:44px;height:44px;border-radius:50%;border:1px solid var(--ink);background:none;color:var(--ink);font-size:18px;cursor:pointer;flex:none}
+.count{font-size:13px;font-weight:600;opacity:.8;flex:none}
+button:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media(max-width:560px){.count{display:none}}
+</style>
+<div class="picker">
+  <button class="arrow" id="prev" aria-label="Previous case">‹</button>
+  <div class="dots" id="dots"></div>
+  <button class="arrow" id="next" aria-label="Next case">›</button>
+  <span class="count" id="count"></span>
+</div>
+
+<script>
+{
+const C=[
+{k:"KAHAWAI",u:"kahawai.html",logo:"kahawai",bg:"#1E5BB0",ink:"#ffffff",acc:"#0B2A55",tag:"Product design · Checkout",
+ t:"A year of dead stock, sold in 3 weeks with one pop-up",
+ l:"A post-purchase combo for a car cover brand, using its best seller to move the products that wouldn’t sell alone.",
+ ch:["Conversion","Behavioural design","E-commerce"],
+ p:"Niche covers sat in stock all year, and coupon pop-ups got closed like spam.",
+ m:"Paired the slow covers with the best-selling car cover in a post-purchase combo, and replaced the plain close X with “continue and lose the discount”.",
+ b:"7.2% vs 2.8%",n:"Combo take rate against the Black Friday before, which had the easier product to sell. 70 units gone in 3 weeks."},
+{k:"REIS",u:"reis.html",logo:"reis",bg:"#23233F",ink:"#ffffff",acc:"#B98A4C",tag:"UX · Financial services",
+ t:"2,800 verified reviews, and a site that looked like it didn’t deserve them",
+ l:"A redesign of navigation and tone for a Brazilian debt revision firm.",
+ ch:["UX research","Information architecture","Trust"],
+ p:"An ISO-certified company with strong reviews lost visitors to a confusing, cold website.",
+ m:"Rebuilt the navigation from research and used emotional framing, letting people identify their own situation first.",
+ b:"Adopted",n:"The redesign became the base of the new site the company is building."},
+{k:"ODEI",u:"odei.html",logo:"odei",on:"#111111",bg:"#2A2A2A",ink:"#ffffff",acc:"#F5A623",tag:"Product design · B2B construction",
+ t:"Every jackhammer, pour and hour on site, as a searchable event",
+ l:"An event log system that turns site activity into records a team can actually find.",
+ ch:["B2B","Systems design","Search"],
+ p:"Site activity lived in notebooks and memory, so nobody could trace what happened and when.",
+ m:"Defined what was worth recording, designed a fast event form and a searchable log, then defended it live to CEOs who design.",
+ b:"In use",n:"Running on a construction site in Bilbao."},
+{k:"BET365",u:"bet365.html",logo:"bet365",bg:"#04704F",ink:"#ffffff",acc:"#0B3B2A",tag:"UX concept · Responsible gambling",
+ t:"Setting a deposit limit is harder than placing a bet. The audit and the fix",
+ l:"A concept that rebalances how much effort safety takes compared with spending.",
+ ch:["UX audit","Research","Ethical design"],
+ p:"The flow to limit deposits jumps through hidden links, external sites and a second login.",
+ m:"Mapped the asymmetry step by step and proposed three targeted interventions with before and after screens.",
+ b:"30 people",n:"Bettors in five countries. Most had never used a deposit limit, and many didn’t know it existed. Concept work."},
+{k:"VIVER MAIS",u:"vivermais.html",logo:"vivermais",bg:"#00564A",ink:"#ffffff",acc:"#00A84A",tag:"Graphic design · Social",
+ t:"Pop culture to keep followers watching a building go up",
+ l:"Construction updates for a housing cooperative, told through references people already love.",
+ ch:["Social content","Strategy","Brand"],
+ p:"Progress photos of a building site are the same every week, and followers stopped watching.",
+ m:"Hooked each post on a trend people were already talking about, with AI images made for the theme and a finish matched to the audience.",
+ b:"1.8k → 9k",n:"Followers in one year, with engagement more than tripled against the same period the year before."},
+{k:"ELI Z",u:"elizgroup.html",logo:"eliz",dot:"#111111",bg:"#F3F1EC",ink:"#111111",acc:"#111111",tag:"Graphic design · Seasonal campaign",
+ t:"17% up on rain gear, right on schedule",
+ l:"A seasonal campaign mixing three angles instead of betting on one.",
+ ch:["Display ads","Social","Campaign"],
+ p:"Rain gear sales live or die in a short season, and one ad angle wasn’t enough to carry it.",
+ m:"Ran feature-led, seasonal push and behavioural reinforcement creatives together across display and social.",
+ b:"+17%",n:"Rain gear sales against the previous rainy season, in a 40-day campaign for Australia and New Zealand."},
+{k:"RECO",u:"reco.html",logo:"reco",disc:"#F1F1F1",bg:"#24B5CE",ink:"#0B2A33",acc:"#0B2A33",tag:"Graphic design · Posters",
+ t:"Eight posters, one month, one hunt through film, manga and music",
+ l:"A personal poster series built from references across pop culture.",
+ ch:["Illustration","Print","Personal project"],
+ p:"Eight posters in a month, each needing its own reference without the series falling apart.",
+ m:"Set a shared system for type and composition, then let each reference lead its own poster.",
+ b:"Sold",n:"Artwork rights sold to the Brazilian store Maid in Brazil."}];
+const $=id=>document.getElementById(id),R=document.documentElement,m=$("m");
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const face=(c,s)=>c.logo?`<img src="logos/${c.logo}.png" alt="${esc(c.k)} logo" >`:`<b class="wm">${esc(c.k)}</b>`;
+$("dots").innerHTML=C.map((c,i)=>`<button style="background:${c.dot||c.disc||c.bg};color:${c.ink}" aria-label="${esc(c.k)}, case ${i+1}">${c.logo?face(c):`<b>${esc(c.k)}</b>`}</button>`).join("");
+const btns=[...$("dots").children];let cur=-1,lock=0;
+function show(i){
+ i=(i+C.length)%C.length;if(i===cur)return;cur=i;const c=C[i];
+ m.classList.add("swap");
+ setTimeout(()=>{
+  R.style.setProperty("--bg",c.bg);R.style.setProperty("--ink",c.ink);R.style.setProperty("--acc",c.acc);R.style.setProperty("--onacc",c.on||"#ffffff");
+  R.style.setProperty("--soft",c.ink==="#ffffff"?"rgba(255,255,255,.13)":"rgba(0,0,0,.07)");
+  $("word").textContent=c.k;$("tag").textContent=c.tag;$("title").textContent=c.t;$("lede").textContent=c.l;
+  $("chips").innerHTML=c.ch.map(x=>`<span>${esc(x)}</span>`).join("");
+  $("disc").innerHTML=face(c);$("disc").style.background=c.disc||"";$("prob").textContent=c.p;$("open").href=c.u||"#";$("move").textContent=c.m;$("big").textContent=c.b;$("note").textContent=c.n;
+  $("count").textContent=String(i+1).padStart(2,"0")+" / "+String(C.length).padStart(2,"0");
+  btns.forEach((b,j)=>b.setAttribute("aria-current",j===i));
+  btns[i].scrollIntoView({block:"nearest",inline:"center",behavior:"smooth"});
+  requestAnimationFrame(()=>m.classList.remove("swap"));
+ },cur<0?0:280);
+}
+btns.forEach((b,i)=>b.onclick=()=>show(i));
+$("prev").onclick=()=>show(cur-1);$("next").onclick=()=>show(cur+1);
+addEventListener("keydown",e=>{if(e.key==="ArrowRight")show(cur+1);if(e.key==="ArrowLeft")show(cur-1)});
+let x0=null;m.addEventListener("pointerdown",e=>x0=e.clientX);
+m.addEventListener("pointerup",e=>{if(x0!==null&&Math.abs(e.clientX-x0)>50)show(cur+(e.clientX<x0?1:-1));x0=null});
+show(0);
+}
+</script>
+</body>
+</html>

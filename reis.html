@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reis Revisional case</title>
+<meta name="claude:search" content="A portfolio case study page about the redesign of a Brazilian debt revision consultancy website. Navy and gold hero with the redesigned site in a browser frame, research benchmarks, five design decisions with screens, and a gallery of the full redesign.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#9A7438;--deep:#23233F;--tint:#F6F1E8;--ink:#17172B}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Inter Tight",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}img{max-width:100%;display:block}
+.w{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
+h2{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(32px,4vw,48px);line-height:1.05;margin:0 0 18px}
+p{margin:0 0 16px;max-width:66ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--deep);color:#fff;position:relative;overflow:hidden;padding-bottom:64px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.top a{text-decoration:none;font-weight:600}
+.brand{font-family:Anton,sans-serif;font-size:22px;font-weight:400!important}
+.bgw{position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);font-family:Anton,sans-serif;font-size:clamp(140px,28vw,420px);color:rgba(255,255,255,.06);white-space:nowrap;pointer-events:none}
+.hg{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center;padding-top:24px}
+.tag{font-size:14px;font-weight:600;color:#D9B37A;margin-bottom:14px}
+h1{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(40px,5vw,64px);line-height:1.02;margin:0 0 18px}
+h1 i{color:#D9B37A;font-style:italic}
+.hero p{opacity:.9}
+.browser{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 40px 80px rgba(0,0,0,.4);animation:fl 7s ease-in-out infinite}
+.browser .bar{height:28px;background:#ECECF1;display:flex;gap:6px;align-items:center;padding:0 12px}
+.browser .bar i{width:10px;height:10px;border-radius:50%;background:#C9C9D3}
+@keyframes fl{50%{transform:translateY(-12px)}}
+.stats{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px}
+.stats div{background:rgba(255,255,255,.07);border:1px solid rgba(217,179,122,.3);border-radius:18px;padding:20px}
+.stats b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:clamp(30px,3.6vw,46px);line-height:1;color:#D9B37A}
+.stats span{font-size:14px;opacity:.9}
+@media(max-width:820px){.hg{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){.bgw{display:none}}
+</style>
+<section class="hero">
+  <div class="bgw">REIS</div>
+  <div class="w">
+    <div class="top"><a class="brand" href="index.html">RAPHAEL THALLES</a><a href="index.html">← All work</a></div>
+    <div class="hg">
+      <div>
+        <div class="tag">UX research · Information architecture · Web redesign</div>
+        <h1>A firm people trusted with their debt, and a site that <i>didn’t look like it</i></h1>
+        <p>Reis Revisional helps Brazilians renegotiate abusive interest on car loans, credit cards and business debt. Its reputation was solid: more than 10,000 clients and 2,900 verified reviews. Its website made it look like one more risky offer. I redesigned it around the person arriving with a problem.</p>
+      </div>
+      <div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="img/reis_hero.jpg" alt="Redesigned Reis Revisional homepage hero"></div>
+    </div>
+    <div class="stats">
+      <div><b>7+ → 2</b><span>flat service links regrouped into two clear categories</span></div>
+      <div><b>3 banks</b><span>benchmarked to borrow the trust people already give their bank</span></div>
+      <div><b>Adopted</b><span>as the base of the new site the company is now building</span></div>
+    </div>
+  </div>
+</section>
+<style>
+.sec{padding:72px 0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.tint{background:var(--tint)}
+.q{font-family:"Instrument Serif",serif;font-size:clamp(26px,3vw,36px);line-height:1.15;color:var(--blue);border-left:3px solid var(--blue);padding-left:20px;margin:8px 0 0}
+.glance{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding-top:36px;padding-bottom:36px;border-bottom:1px solid #e3e8f0}
+.glance small{display:block;font-size:13px;font-weight:700;color:var(--blue);margin-bottom:4px}
+.glance span{font-size:15px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr);gap:24px}.glance{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div class="w glance">
+  <div><small>My role</small><span>Research, information architecture, UI redesign of the full site</span></div>
+  <div><small>Client</small><span>Reis Revisional, debt revision consultancy on Avenida Paulista, São Paulo</span></div>
+  <div><small>Audience</small><span>People in debt, often stressed, deciding on sums worth tens of thousands of reais</span></div>
+  <div><small>Status</small><span>Delivered and used as the base of the company’s new site</span></div>
+</div>
+<section class="sec">
+  <div class="w two">
+    <div>
+      <h2>The problem</h2>
+      <p>The company had operated since 2013, held ISO 9001 certification, had served more than 10,000 clients and had 2,900 verified reviews. None of that came through on the website.</p>
+      <p>The homepage opened with company history instead of the visitor’s problem. More than seven services sat in one flat list with no grouping, so someone already anxious about money had to work out on their own which one applied to them. The visual style looked closer to a quick-loan ad than to a firm you hand your finances to.</p>
+    </div>
+    <div>
+      <h2>Why it mattered</h2>
+      <p>People don’t arrive at a debt revision site browsing. They arrive worried, often after a letter from the bank, and they decide in seconds whether this company is serious or another scam.</p>
+      <p class="q">For a stressed visitor, a site that looks unsure reads as a company that is unsure.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec tint">
+  <div class="w two">
+    <div>
+      <h2>Research: borrow trust that already exists</h2>
+      <p>The goal was for Reis to look like an institution people already trust with their money, and not like a fintech promising miracles.</p>
+      <p>I benchmarked Banco do Brasil, Itaú and Caixa Econômica Federal on four things: colour, typography weight, how they structure navigation, and how they balance authority with being easy to approach.</p>
+    </div>
+    <div>
+      <p>What came out of it shaped the whole redesign. Deep navy and restrained gold instead of loud colours. Heavier headlines that feel stable. Few top-level choices. And proof (numbers, seals, reviews) placed where doubt happens, not hidden in an “About us” page.</p>
+      <img src="img/reis_trust.jpg" alt="Trust section with client numbers and office location" style="border-radius:16px;margin-top:8px">
+    </div>
+  </div>
+</section>
+
+<style>
+.dec2{display:grid;gap:56px}
+.row{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:center}
+.row:nth-child(even) .txt{order:2}
+.row h3{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(26px,3vw,36px);line-height:1.1;margin:0 0 12px}
+.row small{display:block;font-size:13px;font-weight:700;color:var(--blue);margin-bottom:8px}
+.row img{border-radius:16px;box-shadow:0 20px 50px rgba(23,23,43,.15)}
+@media(max-width:820px){.row{grid-template-columns:minmax(0,1fr);gap:20px}.row:nth-child(even) .txt{order:0}}
+</style>
+<section class="sec">
+  <div class="w">
+    <h2>Four decisions behind the redesign</h2>
+    <div class="dec2" style="margin-top:36px">
+      <div class="row"><div class="txt"><small>01 · Navigation</small><h3>Seven services became two doors</h3><p>The flat list of 7+ services turned into two categories: reducing abusive interest, and analysis and revision. Each got an icon and a one-line description. Fewer choices up front means a faster first step for someone who doesn’t know the jargon.</p></div><img src="img/reis_services.jpg" alt="Services and benefits section of the redesign"></div>
+      <div class="row"><div class="txt"><small>02 · Self-identification</small><h3>Start from the visitor’s debt, not the company’s story</h3><p>Right below the hero, visitors pick their type of debt: vehicles, loans, credit card or business. The page answers for that case. People recognise their situation before they read a single word about the company.</p></div><img src="img/reis_debt.jpg" alt="Debt type selector with vehicle financing explanation"></div>
+      <div class="row"><div class="txt"><small>03 · Emotional framing</small><h3>Ask the question they’re afraid to ask</h3><p>The old site led with credentials. The redesign leads with “What happens if I don’t pay my car financing?”, the question people actually type into Google at night. The answer is honest about the consequences, including the emotional ones, and then points to a way out. The aim was to show understanding, not to scare.</p></div><img src="img/reis_debt.jpg" alt="Emotional framing question about unpaid car financing" style="object-fit:cover;object-position:left bottom;aspect-ratio:16/9"></div>
+      <div class="row"><div class="txt"><small>04 · Proof and action</small><h3>Put the proof where the doubt is, and one clear next step</h3><p>Real client reviews show the saving each person got, like 89% or 91% off their debt, so the proof is in the visitor’s own terms. Client numbers, years in the market and review counts sit next to the office address on Avenida Paulista. Certifications (ISO 9001, Procon, FEBRABAN, SSL) close the page. Every section ends in the same primary action, the online calculator, with contact as a quieter second option.</p></div><img src="img/reis_footer.jpg" alt="Footer with certifications and seals"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.gal img{border-radius:14px;background:#fff}
+.gal a{display:inline-block;margin-top:24px;font-weight:600}
+@media(max-width:700px){.gal{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec tint">
+  <div class="w">
+    <h2>The full redesign</h2>
+    <div class="gal">
+      <img src="img/reis_hero.jpg" alt="Homepage hero">
+      <img src="img/reis_debt.jpg" alt="Debt type selector">
+      <img src="img/reis_services.jpg" alt="Services and benefits">
+      <img src="img/reis_content.jpg" alt="Content hub and client reviews">
+      <img src="img/reis_trust.jpg" alt="Trust and location">
+      <img src="img/reis_faq.jpg" alt="FAQ">
+    </div>
+  </div>
+</section>
+
+<style>
+.out{background:var(--deep);color:#fff}
+.out p{opacity:.92}
+.out .two{gap:32px}
+</style>
+<section class="sec out">
+  <div class="w two">
+    <div><h2>Outcome</h2><p>The redesign became the base of the new site Reis Revisional is building. I’ve since left the company and still keep in touch with the team.</p></div>
+    <div><p>There are no live metrics yet, because the new site isn’t public. What the work delivered is a structure the company chose to build on: a clearer path from “I have a problem” to “here’s my first step”, and a look that matches the trust the firm had already earned.</p></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="w two">
+    <div><h2>What I’d do differently</h2></div>
+    <div>
+      <p>Test the debt-type selector with five or six real clients before building it, to check that the four categories match how people describe their own debt.</p>
+      <p>Agree on success measures with the company before launch, such as calculator starts and contact requests per visit, so the new site can be compared against the old one.</p>
+      <p>Write tone guidelines for the emotional copy, so future pages stay on the side of empathy and never slide into fear.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.next{background:#2A2A2A;color:#fff;text-decoration:none;display:block}
+.next .w{display:flex;justify-content:space-between;align-items:center;gap:24px;padding-top:48px;padding-bottom:48px}
+.next small{font-size:14px;opacity:.8}
+.next strong{display:block;font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(28px,3.4vw,42px);line-height:1.1}
+.next span{font-size:32px}
+</style>
+<a class="next" href="odei.html"><div class="w"><div><small>Next case</small><strong>ODEI</strong></div><span aria-hidden="true">→</span></div></a>
+
+</body>
+</html>
